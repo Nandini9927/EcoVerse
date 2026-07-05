@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+html{
+  scroll-behavior:smooth;
+}
+
+.dark{
+  background:#111827;
+  color:white;
+}
+
+body{
+  font-family:"Sora",sans-serif;
+  background:#F7FFF8;
+  overflow-x:hidden;
+}
