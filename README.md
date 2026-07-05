@@ -1,16 +1,77 @@
-# React + Vite
+# 🌿 EcoVerse – AI Powered Sustainable Lifestyle Platform
+EcoVerse is a modern sustainability web application built using **React, Vite, and Tailwind CSS**. It encourages users to adopt eco-friendly habits by tracking their environmental impact, completing daily challenges, earning rewards, and monitoring their sustainability journey through an interactive dashboard.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## ✨ Features
+- 🌱 Interactive Landing Page
+- 📊 Eco Dashboard
+- 🌍 Carbon Tracker
+- 🎯 Daily Eco Challenges
+- 🏆 Rewards System
+- 🪙 Eco Coins & Level System
+- 🥇 Leaderboard
+- 👤 User Profile
+- 🤖 EcoBot AI Assistant
+- 🔔 Notification Panel
+- 🌙 Dark / Light Theme
+- 📈 Weekly Progress Chart
+- 📱 Fully Responsive Design
+- 💾 Local Storage Support
 
-Currently, two official plugins are available:
+## 🛠 Tech Stack
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Libraries
+- React Router DOM
+- Framer Motion
+- Recharts
+- Lucide React
 
-## React Compiler
+### State Management
+- React Context API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Storage
+- Local Storage
 
-## Expanding the ESLint configuration
+## 🌍 Project Workflow
+Home Page
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⬇
+
+Login
+
+⬇
+
+Dashboard
+
+⬇
+
+Complete Eco Challenges
+
+⬇
+
+Increase Eco Score
+
+⬇
+
+Earn Rewards & Eco Coins
+
+⬇
+
+View Leaderboard
+
+⬇
+
+Track Sustainability Progress
+
+## 🚀 Future Enhancements
+- Firebase Authentication
+- Real AI Chatbot Integration
+- Carbon Footprint API
+- QR Code Based Rewards
+- Community Challenges
+- Mobile Application
+- Admin Dashboard
+- Achievement Badges
